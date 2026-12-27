@@ -51,6 +51,32 @@ st.markdown(
         color: var(--asset-muted);
     }
 
+    .app-back-link {
+        display: inline-flex;
+        align-items: center;
+        margin-bottom: 1.2rem;
+        padding: 0.6rem 0.9rem;
+        border: 1px solid #cbd8e8;
+        border-radius: 9px;
+        background: #ffffff;
+        box-shadow: 0 3px 12px rgba(28, 48, 79, 0.05);
+        color: #1d416e !important;
+        font-size: 0.9rem;
+        font-weight: 650;
+        text-decoration: none !important;
+    }
+
+    .app-back-link:hover {
+        border-color: #90a8c7;
+        background: #eaf1fa;
+        color: #15345a !important;
+    }
+
+    .app-back-link:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 2px;
+    }
+
     .app-kicker {
         display: flex;
         align-items: center;
@@ -181,6 +207,10 @@ st.markdown(
     }
     </style>
     """,
+    unsafe_allow_html=True,
+)
+st.markdown(
+    '<a class="app-back-link" href="https://jdxhenry.github.io/AssetMatch-AI/">← Back to project site</a>',
     unsafe_allow_html=True,
 )
 st.markdown(

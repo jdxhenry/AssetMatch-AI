@@ -1,5 +1,7 @@
 # AssetMatch AI
 
+## Summary
+
 Local prototype for reconciling IT asset inventories from discovery and CMDB tools. It standardizes inventory fields, retrieves plausible cross-source pairs, scores those pairs, and leaves every decision to a human reviewer. It never writes to, merges, or deletes source-system records.
 
 The demo represents Lansweeper, ServiceNow CMDB, SCCM, Snow, and Flexera with fictional records. It uses pandas, scikit-learn, and Streamlit and runs on a CPU without a paid AI API.
