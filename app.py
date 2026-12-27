@@ -39,6 +39,10 @@ if input_mode == "Synthetic demo":
     records = normalize_records(demo.drop(columns=["ground_truth_id"]))
     st.info("Using fictional demo records with hidden labels. No production or employer data is included.")
 else:
+    st.warning(
+        "This app may be hosted on a public service. Do not upload confidential, personal, "
+        "or production inventory data. Use fictional or otherwise non-sensitive CSVs only."
+    )
     uploads = st.file_uploader(
         "Upload one or more inventory CSV files",
         type=["csv"],
