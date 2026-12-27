@@ -1,0 +1,176 @@
+record_id,source,hostname,serial_number,manufacturer,model,operating_system,device_type,last_seen,ground_truth_id,hostname_normalized,serial_normalized,manufacturer_normalized,model_normalized,operating_system_normalized,device_type_normalized
+SNO-00001,Snow,Del-Latitude-001,DEMO-000001,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-01-08,SYN-00001,dellatitude001,DEMO000001,dell,latitude 5420,windows 11 pro,laptop
+SCC-00001,SCCM,del-latitude-001,DEMO-000001,Dell,Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-09-26,SYN-00001,dellatitude001,DEMO000001,dell,latitude 5420,microsoft windows 11 pro,laptop
+SER-00001,ServiceNow CMDB,del_latitude_001.example.invalid,DEMO-000001,Dell Inc.,Dell Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-07-05,SYN-00001,dellatitude001,DEMO000001,dell,dell latitude 5420,microsoft windows 11 pro,laptop
+FLE-00001,Flexera,,DEMO-000001,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-03-23,SYN-00001,,DEMO000001,dell,latitude 5420,windows 11 pro,laptop
+FLE-00002,Flexera,HP-EliteBook-002,DEMO-000002,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-08-21,SYN-00002,hpelitebook002,DEMO000002,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00002,ServiceNow CMDB,hp_elitebook_002.example.invalid,DEMO-000002,Hewlett Packard,HP EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-09-11,SYN-00002,hpelitebook002,DEMO000002,hp,hp elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SNO-00002,Snow,HP-EliteBook-002,,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-12-12,SYN-00002,hpelitebook002,,hp,elitebook 840 g8,windows 10 enterprise,laptop
+LAN-00002,Lansweeper,,DEMO-000002,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-01-28,SYN-00002,,DEMO000002,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00003,ServiceNow CMDB,len_thinkpad_003.example.invalid,DEMO-000003,Lenovo Group Ltd.,Lenovo ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-01-09,SYN-00003,lenthinkpad003,DEMO000003,lenovo,lenovo thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+LAN-00003,Lansweeper,,DEMO-000003,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-09-18,SYN-00003,,DEMO000003,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SCC-00003,SCCM,len-thinkpad-003,DEMO-000003,Lenovo,ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-06-11,SYN-00003,lenthinkpad003,DEMO000003,lenovo,thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+SCC-00004,SCCM,app-macbook-004,DEMO-000004,Apple,MacBook Pro 14,macOS 14,Laptop,2026-01-02,SYN-00004,appmacbook004,DEMO000004,apple,macbook pro 14,macos 14,laptop
+LAN-00004,Lansweeper,App-MacBook-004,DEMO-000004,Apple,MacBook Pro 14,macOS 14,Laptop,2026-05-16,SYN-00004,appmacbook004,DEMO000004,apple,macbook pro 14,macos 14,laptop
+LAN-00005,Lansweeper,,DEMO-000005,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-01-20,SYN-00005,,DEMO000005,dell,optiplex 7090,windows 10 enterprise,desktop
+SER-00005,ServiceNow CMDB,del_optiplex_005.example.invalid,DEMO-000005,Dell Inc.,Dell OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-12-19,SYN-00005,deloptiplex005,DEMO000005,dell,dell optiplex 7090,microsoft windows 10 enterprise,desktop
+SNO-00005,Snow,Del-OptiPlex-005,DEMO-X00005,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-11-04,SYN-00005,deloptiplex005,DEMOX00005,dell,optiplex 7090,windows 10 enterprise,desktop
+SCC-00005,SCCM,del-optiplex-005,,Dell,OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-09-10,SYN-00005,deloptiplex005,,dell,optiplex 7090,microsoft windows 10 enterprise,desktop
+SCC-00006,SCCM,cis-catalyst-006,DEMO-000006,Cisco,Catalyst 9300,IOS XE,Network,2026-05-22,SYN-00006,ciscatalyst006,DEMO000006,cisco,catalyst 9300,ios xe,network
+LAN-00006,Lansweeper,Cis-Catalyst-006,DEMO-000006,Cisco,Catalyst 9300,IOS XE,Network,2026-09-21,SYN-00006,ciscatalyst006,DEMO000006,cisco,catalyst 9300,ios xe,network
+SNO-00006,Snow,Cis-Catalyst-006,DEMO-000006,Cisco,Catalyst 9300,IOS XE,Network,2026-05-02,SYN-00006,ciscatalyst006,DEMO000006,cisco,catalyst 9300,ios xe,network
+SNO-00007,Snow,Mic-Surface-007,DEMO-X00007,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-04-08,SYN-00007,micsurface007,DEMOX00007,microsoft,surface laptop 5,windows 11 pro,laptop
+FLE-00007,Flexera,Mic-Surface-007,DEMO-000007,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-12-19,SYN-00007,micsurface007,DEMO000007,microsoft,surface laptop 5,windows 11 pro,laptop
+SER-00007,ServiceNow CMDB,mic_surface_007.example.invalid,DEMO-000007,Microsoft,Microsoft Surface Laptop 5,Microsoft Windows 11 Pro,Laptop,2026-06-19,SYN-00007,micsurface007,DEMO000007,microsoft,microsoft surface laptop 5,microsoft windows 11 pro,laptop
+LAN-00007,Lansweeper,Mic-Surface-007,DEMO-000007,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-06-12,SYN-00007,micsurface007,DEMO000007,microsoft,surface laptop 5,windows 11 pro,laptop
+SER-00008,ServiceNow CMDB,vmw_virtual_008.example.invalid,DEMO-000008,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-02-17,SYN-00008,vmwvirtual008,DEMO000008,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+SCC-00008,SCCM,,DEMO-000008,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-09-25,SYN-00008,,DEMO000008,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00009,Snow,Del-Latitude-009,DEMO-000009,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-01-10,SYN-00009,dellatitude009,DEMO000009,dell,latitude 5420,windows 11 pro,laptop
+FLE-00009,Flexera,Del-Latitude-009,DEMO-000009,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-06-07,SYN-00009,dellatitude009,DEMO000009,dell,latitude 5420,windows 11 pro,laptop
+SCC-00010,SCCM,hp-elitebook-010,DEMO-000010,HP,EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-08-23,SYN-00010,hpelitebook010,DEMO000010,hp,elitebook 840 g8,microsoft windows 10 enterprise,laptop
+LAN-00010,Lansweeper,HP-EliteBook-010,DEMO-X00010,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-02-25,SYN-00010,hpelitebook010,DEMOX00010,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SNO-00011,Snow,,DEMO-000011,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-01-24,SYN-00011,,DEMO000011,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SER-00011,ServiceNow CMDB,len_thinkpad_011.example.invalid,DEMO-000011,Lenovo Group Ltd.,Lenovo ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-05-12,SYN-00011,lenthinkpad011,DEMO000011,lenovo,lenovo thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+FLE-00012,Flexera,App-MacBook-012,DEMO-000012,Apple,MacBook Pro 14,macOS 14,Laptop,2026-12-27,SYN-00012,appmacbook012,DEMO000012,apple,macbook pro 14,macos 14,laptop
+SNO-00012,Snow,App-MacBook-012,DEMO-000012,Apple,MacBook Pro 14,macOS 14,Laptop,2026-02-11,SYN-00012,appmacbook012,DEMO000012,apple,macbook pro 14,macos 14,laptop
+SER-00012,ServiceNow CMDB,app_macbook_012.example.invalid,DEMO-000012,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-05-15,SYN-00012,appmacbook012,DEMO000012,apple,apple macbook pro 14,macos 14,laptop
+SCC-00013,SCCM,,DEMO-000013,Dell,OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-08-12,SYN-00013,,DEMO000013,dell,optiplex 7090,microsoft windows 10 enterprise,desktop
+SER-00013,ServiceNow CMDB,del_optiplex_013.example.invalid,DEMO-X00013,Dell Inc.,Dell OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-10-05,SYN-00013,deloptiplex013,DEMOX00013,dell,dell optiplex 7090,microsoft windows 10 enterprise,desktop
+LAN-00014,Lansweeper,Cis-Catalyst-014,DEMO-000014,Cisco,Catalyst 9300,IOS XE,Network,2026-03-22,SYN-00014,ciscatalyst014,DEMO000014,cisco,catalyst 9300,ios xe,network
+SNO-00014,Snow,Cis-Catalyst-014,DEMO-000014,Cisco,Catalyst 9300,IOS XE,Network,2026-05-14,SYN-00014,ciscatalyst014,DEMO000014,cisco,catalyst 9300,ios xe,network
+SER-00014,ServiceNow CMDB,,DEMO-000014,Cisco,Cisco Catalyst 9300,IOS XE,Network,2026-03-25,SYN-00014,,DEMO000014,cisco,cisco catalyst 9300,ios xe,network
+SNO-00015,Snow,Mic-Surface-015,DEMO-000015,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-04-16,SYN-00015,micsurface015,DEMO000015,microsoft,surface laptop 5,windows 11 pro,laptop
+SCC-00015,SCCM,mic-surface-015,DEMO-000015,Microsoft,Surface Laptop 5,Microsoft Windows 11 Pro,Laptop,2026-02-11,SYN-00015,micsurface015,DEMO000015,microsoft,surface laptop 5,microsoft windows 11 pro,laptop
+LAN-00016,Lansweeper,VMw-Virtual-016,DEMO-000016,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-05-03,SYN-00016,vmwvirtual016,DEMO000016,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00016,Snow,VMw-Virtual-016,DEMO-000016,VMware,VIRTUAL MACHINE,Ubuntu 22.04 LTS,Virtual machine,2026-03-24,SYN-00016,vmwvirtual016,DEMO000016,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+FLE-00016,Flexera,VMw-Virtual-016,DEMO-000016,VMware,VIRTUAL MACHINE,Ubuntu 22.04 LTS,Virtual machine,2026-11-05,SYN-00016,vmwvirtual016,DEMO000016,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00017,Lansweeper,Del-Latitude-017,DEMO-000017,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-12-14,SYN-00017,dellatitude017,DEMO000017,dell,latitude 5420,windows 11 pro,laptop
+SCC-00017,SCCM,del-latitude-017,DEMO-000017,Dell,Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-11-07,SYN-00017,dellatitude017,DEMO000017,dell,latitude 5420,microsoft windows 11 pro,laptop
+FLE-00017,Flexera,,DEMO-000017,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-06-22,SYN-00017,,DEMO000017,dell,latitude 5420,windows 11 pro,laptop
+SNO-00018,Snow,HP-EliteBook-018,DEMO-000018,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-07-07,SYN-00018,hpelitebook018,DEMO000018,hp,elitebook 840 g8,windows 10 enterprise,laptop
+FLE-00018,Flexera,HP-EliteBook-018,DEMO-000018,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-04-08,SYN-00018,hpelitebook018,DEMO000018,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00018,ServiceNow CMDB,hp_elitebook_018.example.invalid,DEMO-000018,Hewlett Packard,HP EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-11-07,SYN-00018,hpelitebook018,DEMO000018,hp,hp elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SCC-00018,SCCM,hp-elitebook-018,DEMO-000018,HP,EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-10-16,SYN-00018,hpelitebook018,DEMO000018,hp,elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SNO-00019,Snow,Len-ThinkPad-019,DEMO-000019,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-08-11,SYN-00019,lenthinkpad019,DEMO000019,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+LAN-00019,Lansweeper,Len-ThinkPad-019,DEMO-000019,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-07-07,SYN-00019,lenthinkpad019,DEMO000019,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+FLE-00019,Flexera,Len-ThinkPad-019,DEMO-000019,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-11-16,SYN-00019,lenthinkpad019,DEMO000019,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SCC-00019,SCCM,len-thinkpad-019,DEMO-000019,Lenovo,ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-05-16,SYN-00019,lenthinkpad019,DEMO000019,lenovo,thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+SER-00020,ServiceNow CMDB,app_macbook_020.example.invalid,,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-02-10,SYN-00020,appmacbook020,,apple,apple macbook pro 14,macos 14,laptop
+FLE-00020,Flexera,App-MacBook-020,DEMO-000020,Apple,MACBOOK PRO 14,macOS 14,Laptop,2026-05-18,SYN-00020,appmacbook020,DEMO000020,apple,macbook pro 14,macos 14,laptop
+SNO-00021,Snow,Del-OptiPlex-021,DEMO-000021,Dell,OPTIPLEX 7090,Windows 10 Enterprise,Desktop,2026-10-03,SYN-00021,deloptiplex021,DEMO000021,dell,optiplex 7090,windows 10 enterprise,desktop
+SCC-00021,SCCM,del-optiplex-021,DEMO-000021,Dell,OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-08-07,SYN-00021,deloptiplex021,DEMO000021,dell,optiplex 7090,microsoft windows 10 enterprise,desktop
+FLE-00021,Flexera,Del-OptiPlex-021,DEMO-000021,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-06-26,SYN-00021,deloptiplex021,DEMO000021,dell,optiplex 7090,windows 10 enterprise,desktop
+SCC-00022,SCCM,cis-catalyst-022,DEMO-000022,Cisco,Catalyst 9300,IOS XE,Network,2026-03-28,SYN-00022,ciscatalyst022,DEMO000022,cisco,catalyst 9300,ios xe,network
+SER-00022,ServiceNow CMDB,cis_catalyst_022.example.invalid,DEMO-000022,Cisco,Cisco Catalyst 9300,IOS XE,Network,2026-01-23,SYN-00022,ciscatalyst022,DEMO000022,cisco,cisco catalyst 9300,ios xe,network
+LAN-00022,Lansweeper,Cis-Catalyst-022,DEMO-000022,Cisco,Catalyst 9300,IOS XE,Network,2026-03-21,SYN-00022,ciscatalyst022,DEMO000022,cisco,catalyst 9300,ios xe,network
+FLE-00023,Flexera,Mic-Surface-023,DEMO-X00023,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-02-25,SYN-00023,micsurface023,DEMOX00023,microsoft,surface laptop 5,windows 11 pro,laptop
+SNO-00023,Snow,Mic-Surface-023,DEMO-000023,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-05-20,SYN-00023,micsurface023,DEMO000023,microsoft,surface laptop 5,windows 11 pro,laptop
+FLE-00024,Flexera,,DEMO-000024,VMware,VIRTUAL MACHINE,Ubuntu 22.04 LTS,Virtual machine,2026-09-25,SYN-00024,,DEMO000024,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00024,Lansweeper,VMw-Virtual-024,DEMO-000024,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-08-03,SYN-00024,vmwvirtual024,DEMO000024,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SER-00024,ServiceNow CMDB,vmw_virtual_024.example.invalid,DEMO-000024,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-02-24,SYN-00024,vmwvirtual024,DEMO000024,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+SER-00025,ServiceNow CMDB,del_latitude_025.example.invalid,DEMO-000025,Dell Inc.,Dell Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-10-22,SYN-00025,dellatitude025,DEMO000025,dell,dell latitude 5420,microsoft windows 11 pro,laptop
+LAN-00025,Lansweeper,Del-Latitude-025,DEMO-000025,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-02-04,SYN-00025,dellatitude025,DEMO000025,dell,latitude 5420,windows 11 pro,laptop
+SCC-00025,SCCM,del-latitude-025,DEMO-000025,Dell,Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-09-14,SYN-00025,dellatitude025,DEMO000025,dell,latitude 5420,microsoft windows 11 pro,laptop
+FLE-00025,Flexera,Del-Latitude-025,DEMO-000025,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-09-24,SYN-00025,dellatitude025,DEMO000025,dell,latitude 5420,windows 11 pro,laptop
+FLE-00026,Flexera,HP-EliteBook-026,DEMO-000026,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-06-26,SYN-00026,hpelitebook026,DEMO000026,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00026,ServiceNow CMDB,hp_elitebook_026.example.invalid,DEMO-000026,Hewlett Packard,HP EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-09-15,SYN-00026,hpelitebook026,DEMO000026,hp,hp elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SCC-00026,SCCM,hp-elitebook-026,DEMO-000026,HP,EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-10-02,SYN-00026,hpelitebook026,DEMO000026,hp,elitebook 840 g8,microsoft windows 10 enterprise,laptop
+LAN-00027,Lansweeper,,,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-05-28,SYN-00027,,,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SER-00027,ServiceNow CMDB,len_thinkpad_027.example.invalid,DEMO-000027,Lenovo Group Ltd.,Lenovo ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-01-18,SYN-00027,lenthinkpad027,DEMO000027,lenovo,lenovo thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+FLE-00028,Flexera,App-MacBook-028,DEMO-000028,Apple,MacBook Pro 14,macOS 14,Laptop,2026-06-19,SYN-00028,appmacbook028,DEMO000028,apple,macbook pro 14,macos 14,laptop
+LAN-00028,Lansweeper,App-MacBook-028,DEMO-000028,Apple,MacBook Pro 14,macOS 14,Laptop,2026-05-19,SYN-00028,appmacbook028,DEMO000028,apple,macbook pro 14,macos 14,laptop
+SNO-00028,Snow,App-MacBook-028,DEMO-000028,Apple,MACBOOK PRO 14,macOS 14,Laptop,2026-08-17,SYN-00028,appmacbook028,DEMO000028,apple,macbook pro 14,macos 14,laptop
+SER-00028,ServiceNow CMDB,app_macbook_028.example.invalid,DEMO-000028,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-01-06,SYN-00028,appmacbook028,DEMO000028,apple,apple macbook pro 14,macos 14,laptop
+SNO-00029,Snow,Del-OptiPlex-029,DEMO-000029,Dell,OPTIPLEX 7090,Windows 10 Enterprise,Desktop,2026-08-11,SYN-00029,deloptiplex029,DEMO000029,dell,optiplex 7090,windows 10 enterprise,desktop
+FLE-00029,Flexera,Del-OptiPlex-029,DEMO-000029,Dell,OPTIPLEX 7090,Windows 10 Enterprise,Desktop,2026-12-24,SYN-00029,deloptiplex029,DEMO000029,dell,optiplex 7090,windows 10 enterprise,desktop
+LAN-00029,Lansweeper,Del-OptiPlex-029,DEMO-000029,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-04-16,SYN-00029,deloptiplex029,DEMO000029,dell,optiplex 7090,windows 10 enterprise,desktop
+SCC-00030,SCCM,cis-catalyst-030,DEMO-000030,Cisco,Catalyst 9300,IOS XE,Network,2026-08-09,SYN-00030,ciscatalyst030,DEMO000030,cisco,catalyst 9300,ios xe,network
+LAN-00030,Lansweeper,Cis-Catalyst-030,,Cisco,Catalyst 9300,IOS XE,Network,2026-05-24,SYN-00030,ciscatalyst030,,cisco,catalyst 9300,ios xe,network
+FLE-00031,Flexera,,DEMO-000031,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-06-25,SYN-00031,,DEMO000031,microsoft,surface laptop 5,windows 11 pro,laptop
+SER-00031,ServiceNow CMDB,mic_surface_031.example.invalid,DEMO-000031,Microsoft,Microsoft Surface Laptop 5,Microsoft Windows 11 Pro,Laptop,2026-10-20,SYN-00031,micsurface031,DEMO000031,microsoft,microsoft surface laptop 5,microsoft windows 11 pro,laptop
+LAN-00032,Lansweeper,VMw-Virtual-032,DEMO-000032,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-10-27,SYN-00032,vmwvirtual032,DEMO000032,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00032,Snow,,,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-03-10,SYN-00032,,,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+FLE-00032,Flexera,VMw-Virtual-032,DEMO-000032,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-05-06,SYN-00032,vmwvirtual032,DEMO000032,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SER-00032,ServiceNow CMDB,vmw_virtual_032.example.invalid,DEMO-000032,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-12-28,SYN-00032,vmwvirtual032,DEMO000032,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+SCC-00033,SCCM,del-latitude-033,DEMO-000033,Dell,Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-12-21,SYN-00033,dellatitude033,DEMO000033,dell,latitude 5420,microsoft windows 11 pro,laptop
+SNO-00033,Snow,Del-Latitude-033,DEMO-000033,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-05-15,SYN-00033,dellatitude033,DEMO000033,dell,latitude 5420,windows 11 pro,laptop
+LAN-00033,Lansweeper,Del-Latitude-033,DEMO-000033,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-09-24,SYN-00033,dellatitude033,DEMO000033,dell,latitude 5420,windows 11 pro,laptop
+SER-00034,ServiceNow CMDB,,DEMO-000034,Hewlett Packard,HP EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-02-12,SYN-00034,,DEMO000034,hp,hp elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SCC-00034,SCCM,hp-elitebook-034,DEMO-000034,HP,EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-02-26,SYN-00034,hpelitebook034,DEMO000034,hp,elitebook 840 g8,microsoft windows 10 enterprise,laptop
+LAN-00034,Lansweeper,HP-EliteBook-034,DEMO-000034,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-08-11,SYN-00034,hpelitebook034,DEMO000034,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SNO-00035,Snow,Len-ThinkPad-035,DEMO-000035,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-04-26,SYN-00035,lenthinkpad035,DEMO000035,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+FLE-00035,Flexera,Len-ThinkPad-035,DEMO-000035,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-07-19,SYN-00035,lenthinkpad035,DEMO000035,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SNO-00036,Snow,App-MacBook-036,DEMO-000036,Apple,MacBook Pro 14,macOS 14,Laptop,2026-06-25,SYN-00036,appmacbook036,DEMO000036,apple,macbook pro 14,macos 14,laptop
+SCC-00036,SCCM,app-macbook-036,,Apple,MacBook Pro 14,macOS 14,Laptop,2026-12-27,SYN-00036,appmacbook036,,apple,macbook pro 14,macos 14,laptop
+SCC-00037,SCCM,del-optiplex-037,,Dell,OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-03-14,SYN-00037,deloptiplex037,,dell,optiplex 7090,microsoft windows 10 enterprise,desktop
+SNO-00037,Snow,Del-OptiPlex-037,DEMO-000037,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-08-10,SYN-00037,deloptiplex037,DEMO000037,dell,optiplex 7090,windows 10 enterprise,desktop
+SER-00037,ServiceNow CMDB,del_optiplex_037.example.invalid,DEMO-000037,Dell Inc.,Dell OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-05-17,SYN-00037,deloptiplex037,DEMO000037,dell,dell optiplex 7090,microsoft windows 10 enterprise,desktop
+SCC-00038,SCCM,cis-catalyst-038,DEMO-000038,Cisco,Catalyst 9300,IOS XE,Network,2026-01-13,SYN-00038,ciscatalyst038,DEMO000038,cisco,catalyst 9300,ios xe,network
+SER-00038,ServiceNow CMDB,cis_catalyst_038.example.invalid,DEMO-000038,Cisco,Cisco Catalyst 9300,IOS XE,Network,2026-10-27,SYN-00038,ciscatalyst038,DEMO000038,cisco,cisco catalyst 9300,ios xe,network
+LAN-00038,Lansweeper,Cis-Catalyst-038,DEMO-000038,Cisco,Catalyst 9300,IOS XE,Network,2026-11-09,SYN-00038,ciscatalyst038,DEMO000038,cisco,catalyst 9300,ios xe,network
+FLE-00039,Flexera,Mic-Surface-039,,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-11-26,SYN-00039,micsurface039,,microsoft,surface laptop 5,windows 11 pro,laptop
+SCC-00039,SCCM,mic-surface-039,DEMO-000039,Microsoft,Surface Laptop 5,Microsoft Windows 11 Pro,Laptop,2026-09-27,SYN-00039,micsurface039,DEMO000039,microsoft,surface laptop 5,microsoft windows 11 pro,laptop
+SNO-00039,Snow,Mic-Surface-039,DEMO-000039,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-02-20,SYN-00039,micsurface039,DEMO000039,microsoft,surface laptop 5,windows 11 pro,laptop
+SCC-00040,SCCM,vmw-virtual-040,DEMO-000040,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-04-17,SYN-00040,vmwvirtual040,DEMO000040,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00040,Lansweeper,,DEMO-000040,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-12-22,SYN-00040,,DEMO000040,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00040,Snow,VMw-Virtual-040,DEMO-000040,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-09-17,SYN-00040,vmwvirtual040,DEMO000040,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SER-00040,ServiceNow CMDB,vmw_virtual_040.example.invalid,DEMO-000040,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-03-10,SYN-00040,vmwvirtual040,DEMO000040,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+FLE-00041,Flexera,Del-Latitude-041,DEMO-000041,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-03-03,SYN-00041,dellatitude041,DEMO000041,dell,latitude 5420,windows 11 pro,laptop
+SER-00041,ServiceNow CMDB,,DEMO-000041,Dell Inc.,Dell Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-09-10,SYN-00041,,DEMO000041,dell,dell latitude 5420,microsoft windows 11 pro,laptop
+LAN-00042,Lansweeper,HP-EliteBook-042,DEMO-000042,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-11-06,SYN-00042,hpelitebook042,DEMO000042,hp,elitebook 840 g8,windows 10 enterprise,laptop
+FLE-00042,Flexera,HP-EliteBook-042,DEMO-000042,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-01-17,SYN-00042,hpelitebook042,DEMO000042,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00042,ServiceNow CMDB,hp_elitebook_042.example.invalid,DEMO-000042,Hewlett Packard,HP EliteBook 840 G8,Microsoft Windows 10 Enterprise,Laptop,2026-01-04,SYN-00042,hpelitebook042,DEMO000042,hp,hp elitebook 840 g8,microsoft windows 10 enterprise,laptop
+SCC-00043,SCCM,len-thinkpad-043,DEMO-000043,Lenovo,ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-10-20,SYN-00043,lenthinkpad043,DEMO000043,lenovo,thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+FLE-00043,Flexera,Len-ThinkPad-043,DEMO-000043,Lenovo,THINKPAD T14 GEN 2,Windows 11 Pro,Laptop,2026-11-07,SYN-00043,lenthinkpad043,DEMO000043,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SCC-00044,SCCM,app-macbook-044,DEMO-000044,Apple,MacBook Pro 14,macOS 14,Laptop,2026-09-10,SYN-00044,appmacbook044,DEMO000044,apple,macbook pro 14,macos 14,laptop
+SER-00044,ServiceNow CMDB,app_macbook_044.example.invalid,DEMO-000044,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-05-21,SYN-00044,appmacbook044,DEMO000044,apple,apple macbook pro 14,macos 14,laptop
+SNO-00045,Snow,Del-OptiPlex-045,DEMO-000045,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-07-10,SYN-00045,deloptiplex045,DEMO000045,dell,optiplex 7090,windows 10 enterprise,desktop
+FLE-00045,Flexera,Del-OptiPlex-045,DEMO-000045,Dell,OPTIPLEX 7090,Windows 10 Enterprise,Desktop,2026-05-25,SYN-00045,deloptiplex045,DEMO000045,dell,optiplex 7090,windows 10 enterprise,desktop
+SER-00045,ServiceNow CMDB,,DEMO-000045,Dell Inc.,Dell OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-11-28,SYN-00045,,DEMO000045,dell,dell optiplex 7090,microsoft windows 10 enterprise,desktop
+LAN-00045,Lansweeper,Del-OptiPlex-045,DEMO-000045,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-07-09,SYN-00045,deloptiplex045,DEMO000045,dell,optiplex 7090,windows 10 enterprise,desktop
+SER-00046,ServiceNow CMDB,cis_catalyst_046.example.invalid,DEMO-000046,Cisco,Cisco Catalyst 9300,IOS XE,Network,2026-06-18,SYN-00046,ciscatalyst046,DEMO000046,cisco,cisco catalyst 9300,ios xe,network
+FLE-00046,Flexera,Cis-Catalyst-046,,Cisco,Catalyst 9300,IOS XE,Network,2026-03-07,SYN-00046,ciscatalyst046,,cisco,catalyst 9300,ios xe,network
+LAN-00046,Lansweeper,Cis-Catalyst-046,DEMO-000046,Cisco,Catalyst 9300,IOS XE,Network,2026-09-14,SYN-00046,ciscatalyst046,DEMO000046,cisco,catalyst 9300,ios xe,network
+SNO-00046,Snow,Cis-Catalyst-046,DEMO-000046,Cisco,CATALYST 9300,IOS XE,Network,2026-09-05,SYN-00046,ciscatalyst046,DEMO000046,cisco,catalyst 9300,ios xe,network
+SCC-00047,SCCM,mic-surface-047,DEMO-000047,Microsoft,Surface Laptop 5,Microsoft Windows 11 Pro,Laptop,2026-11-03,SYN-00047,micsurface047,DEMO000047,microsoft,surface laptop 5,microsoft windows 11 pro,laptop
+LAN-00047,Lansweeper,Mic-Surface-047,DEMO-000047,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-07-27,SYN-00047,micsurface047,DEMO000047,microsoft,surface laptop 5,windows 11 pro,laptop
+SNO-00047,Snow,Mic-Surface-047,DEMO-000047,Microsoft,SURFACE LAPTOP 5,Windows 11 Pro,Laptop,2026-07-02,SYN-00047,micsurface047,DEMO000047,microsoft,surface laptop 5,windows 11 pro,laptop
+SER-00048,ServiceNow CMDB,vmw_virtual_048.example.invalid,DEMO-000048,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-06-17,SYN-00048,vmwvirtual048,DEMO000048,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00048,Snow,VMw-Virtual-048,DEMO-000048,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-06-12,SYN-00048,vmwvirtual048,DEMO000048,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00049,Lansweeper,Del-Latitude-049,DEMO-000049,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-11-11,SYN-00049,dellatitude049,DEMO000049,dell,latitude 5420,windows 11 pro,laptop
+FLE-00049,Flexera,Del-Latitude-049,DEMO-000049,Dell,LATITUDE 5420,Windows 11 Pro,Laptop,2026-01-14,SYN-00049,dellatitude049,DEMO000049,dell,latitude 5420,windows 11 pro,laptop
+SER-00049,ServiceNow CMDB,del_latitude_049.example.invalid,DEMO-000049,Dell Inc.,Dell Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-02-08,SYN-00049,dellatitude049,DEMO000049,dell,dell latitude 5420,microsoft windows 11 pro,laptop
+LAN-00050,Lansweeper,HP-EliteBook-050,DEMO-000050,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-06-21,SYN-00050,hpelitebook050,DEMO000050,hp,elitebook 840 g8,windows 10 enterprise,laptop
+FLE-00050,Flexera,HP-EliteBook-050,DEMO-X00050,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-08-20,SYN-00050,hpelitebook050,DEMOX00050,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SER-00051,ServiceNow CMDB,len_thinkpad_051.example.invalid,DEMO-000051,Lenovo Group Ltd.,Lenovo ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-01-24,SYN-00051,lenthinkpad051,DEMO000051,lenovo,lenovo thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+FLE-00051,Flexera,Len-ThinkPad-051,DEMO-000051,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-10-16,SYN-00051,lenthinkpad051,DEMO000051,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+FLE-00052,Flexera,App-MacBook-052,DEMO-X00052,Apple,MACBOOK PRO 14,macOS 14,Laptop,2026-07-04,SYN-00052,appmacbook052,DEMOX00052,apple,macbook pro 14,macos 14,laptop
+SER-00052,ServiceNow CMDB,app_macbook_052.example.invalid,DEMO-000052,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-03-23,SYN-00052,appmacbook052,DEMO000052,apple,apple macbook pro 14,macos 14,laptop
+SCC-00052,SCCM,app-macbook-052,DEMO-000052,Apple,MacBook Pro 14,macOS 14,Laptop,2026-02-22,SYN-00052,appmacbook052,DEMO000052,apple,macbook pro 14,macos 14,laptop
+LAN-00052,Lansweeper,,DEMO-000052,Apple,MacBook Pro 14,macOS 14,Laptop,2026-01-28,SYN-00052,,DEMO000052,apple,macbook pro 14,macos 14,laptop
+SER-00053,ServiceNow CMDB,del_optiplex_053.example.invalid,DEMO-000053,Dell Inc.,Dell OptiPlex 7090,Microsoft Windows 10 Enterprise,Desktop,2026-01-10,SYN-00053,deloptiplex053,DEMO000053,dell,dell optiplex 7090,microsoft windows 10 enterprise,desktop
+FLE-00053,Flexera,Del-OptiPlex-053,DEMO-X00053,Dell,OPTIPLEX 7090,Windows 10 Enterprise,Desktop,2026-05-19,SYN-00053,deloptiplex053,DEMOX00053,dell,optiplex 7090,windows 10 enterprise,desktop
+LAN-00053,Lansweeper,Del-OptiPlex-053,DEMO-000053,Dell,OptiPlex 7090,Windows 10 Enterprise,Desktop,2026-12-08,SYN-00053,deloptiplex053,DEMO000053,dell,optiplex 7090,windows 10 enterprise,desktop
+LAN-00054,Lansweeper,Cis-Catalyst-054,DEMO-000054,Cisco,Catalyst 9300,IOS XE,Network,2026-07-14,SYN-00054,ciscatalyst054,DEMO000054,cisco,catalyst 9300,ios xe,network
+FLE-00054,Flexera,Cis-Catalyst-054,DEMO-000054,Cisco,CATALYST 9300,IOS XE,Network,2026-08-09,SYN-00054,ciscatalyst054,DEMO000054,cisco,catalyst 9300,ios xe,network
+SCC-00054,SCCM,,DEMO-000054,Cisco,Catalyst 9300,IOS XE,Network,2026-03-21,SYN-00054,,DEMO000054,cisco,catalyst 9300,ios xe,network
+SER-00054,ServiceNow CMDB,cis_catalyst_054.example.invalid,DEMO-000054,Cisco,Cisco Catalyst 9300,IOS XE,Network,2026-08-28,SYN-00054,ciscatalyst054,DEMO000054,cisco,cisco catalyst 9300,ios xe,network
+LAN-00055,Lansweeper,Mic-Surface-055,DEMO-000055,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-08-21,SYN-00055,micsurface055,DEMO000055,microsoft,surface laptop 5,windows 11 pro,laptop
+SNO-00055,Snow,Mic-Surface-055,DEMO-000055,Microsoft,Surface Laptop 5,Windows 11 Pro,Laptop,2026-07-13,SYN-00055,micsurface055,DEMO000055,microsoft,surface laptop 5,windows 11 pro,laptop
+SCC-00056,SCCM,vmw-virtual-056,DEMO-000056,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-09-11,SYN-00056,vmwvirtual056,DEMO000056,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00056,Lansweeper,VMw-Virtual-056,DEMO-000056,VMware,Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-02-11,SYN-00056,vmwvirtual056,DEMO000056,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SNO-00056,Snow,VMw-Virtual-056,DEMO-000056,VMware,VIRTUAL MACHINE,Ubuntu 22.04 LTS,Virtual machine,2026-11-07,SYN-00056,vmwvirtual056,DEMO000056,vmware,virtual machine,ubuntu 22 04 lts,virtual machine
+SER-00056,ServiceNow CMDB,vmw_virtual_056.example.invalid,DEMO-000056,VMware,VMware Virtual Machine,Ubuntu 22.04 LTS,Virtual machine,2026-11-04,SYN-00056,vmwvirtual056,DEMO000056,vmware,vmware virtual machine,ubuntu 22 04 lts,virtual machine
+LAN-00057,Lansweeper,Del-Latitude-057,DEMO-000057,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-12-13,SYN-00057,dellatitude057,DEMO000057,dell,latitude 5420,windows 11 pro,laptop
+SNO-00057,Snow,Del-Latitude-057,DEMO-000057,Dell,Latitude 5420,Windows 11 Pro,Laptop,2026-01-10,SYN-00057,dellatitude057,DEMO000057,dell,latitude 5420,windows 11 pro,laptop
+SER-00057,ServiceNow CMDB,del_latitude_057.example.invalid,DEMO-000057,Dell Inc.,Dell Latitude 5420,Microsoft Windows 11 Pro,Laptop,2026-10-26,SYN-00057,dellatitude057,DEMO000057,dell,dell latitude 5420,microsoft windows 11 pro,laptop
+LAN-00058,Lansweeper,HP-EliteBook-058,DEMO-000058,HP,EliteBook 840 G8,Windows 10 Enterprise,Laptop,2026-04-25,SYN-00058,hpelitebook058,DEMO000058,hp,elitebook 840 g8,windows 10 enterprise,laptop
+SNO-00058,Snow,HP-EliteBook-058,DEMO-000058,HP,ELITEBOOK 840 G8,Windows 10 Enterprise,Laptop,2026-04-20,SYN-00058,hpelitebook058,DEMO000058,hp,elitebook 840 g8,windows 10 enterprise,laptop
+FLE-00059,Flexera,Len-ThinkPad-059,DEMO-000059,Lenovo,THINKPAD T14 GEN 2,Windows 11 Pro,Laptop,2026-11-12,SYN-00059,lenthinkpad059,DEMO000059,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SNO-00059,Snow,Len-ThinkPad-059,DEMO-000059,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-10-28,SYN-00059,lenthinkpad059,DEMO000059,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+LAN-00059,Lansweeper,Len-ThinkPad-059,DEMO-000059,Lenovo,ThinkPad T14 Gen 2,Windows 11 Pro,Laptop,2026-01-06,SYN-00059,lenthinkpad059,DEMO000059,lenovo,thinkpad t14 gen 2,windows 11 pro,laptop
+SER-00059,ServiceNow CMDB,len_thinkpad_059.example.invalid,DEMO-000059,Lenovo Group Ltd.,Lenovo ThinkPad T14 Gen 2,Microsoft Windows 11 Pro,Laptop,2026-03-08,SYN-00059,lenthinkpad059,DEMO000059,lenovo,lenovo thinkpad t14 gen 2,microsoft windows 11 pro,laptop
+SCC-00060,SCCM,,DEMO-000060,Apple,MacBook Pro 14,macOS 14,Laptop,2026-07-28,SYN-00060,,DEMO000060,apple,macbook pro 14,macos 14,laptop
+SNO-00060,Snow,App-MacBook-060,DEMO-000060,Apple,MacBook Pro 14,macOS 14,Laptop,2026-04-21,SYN-00060,appmacbook060,DEMO000060,apple,macbook pro 14,macos 14,laptop
+SER-00060,ServiceNow CMDB,app_macbook_060.example.invalid,DEMO-000060,Apple,Apple MacBook Pro 14,macOS 14,Laptop,2026-02-26,SYN-00060,appmacbook060,DEMO000060,apple,apple macbook pro 14,macos 14,laptop
+LAN-00060,Lansweeper,App-MacBook-060,DEMO-000060,Apple,MacBook Pro 14,macOS 14,Laptop,2026-05-27,SYN-00060,appmacbook060,DEMO000060,apple,macbook pro 14,macos 14,laptop

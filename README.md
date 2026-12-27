@@ -1,107 +1,72 @@
-# AssetMatch-AI
-AssetMatch AI Intelligent IT Asset Reconciliation and Duplicate Detection
+# AssetMatch AI
 
-Final project for the Building AI course — Elements of AI
+Local prototype for reconciling IT asset inventories from discovery and CMDB tools. It standardizes inventory fields, retrieves plausible cross-source pairs, scores those pairs, and leaves every decision to a human reviewer. It never writes to, merges, or deletes source-system records.
 
-Author: David Xavier Henry J
-Project status: Planned / initial design
-Summary
-AssetMatch AI helps IT teams identify duplicate and inconsistent asset records across inventory and CMDB platforms. It combines text similarity and machine learning to recommend potential matches for human review, improving inventory quality and reconciliation.
-Background
-Organizations often use multiple IT asset discovery and management platforms, such as Lansweeper, Microsoft Configuration Manager (SCCM), Snow License Manager, Flexera and ServiceNow CMDB. The same physical device may appear differently in each system because of naming conventions, incomplete identifiers, outdated inventory or inconsistent data collection.
+The demo represents Lansweeper, ServiceNow CMDB, SCCM, Snow, and Flexera with fictional records. It uses pandas, scikit-learn, and Streamlit and runs on a CPU without a paid AI API.
 
-The project aims to address:
-- Duplicate asset records across inventory sources.
-- Inconsistent hostnames, manufacturer names and device model descriptions.
-- Missing or conflicting serial numbers and other identifiers.
-- Manual effort spent comparing inventory exports and investigating discrepancies.
-- Unreliable asset counts that can affect reporting, lifecycle planning and software license reconciliation.
-These problems can recur whenever organizations import inventory, integrate new discovery sources, migrate platforms or perform periodic reconciliation. Their frequency varies with the environment and data quality; this project does not assume a universal duplicate rate.
+## Features
 
-My motivation comes from my professional experience in IT Asset Management, Software Asset Management, inventory discovery and enterprise tool integrations. I want to explore how the AI techniques learned in the Building AI course can reduce repetitive reconciliation work while preserving human control over asset records.
-How is it used?
-AssetMatch AI is intended for ITAM analysts, CMDB administrators, discovery engineers, SAM specialists and IT operations teams. It could be used during periodic inventory reviews, system migrations, audit preparation or investigation of conflicting records.
-Proposed workflow
-```mermaid
-flowchart TD
-    A[Upload inventory CSV files] --> B[Validate and normalize records]
-    B --> C[Generate candidate record pairs]
-    C --> D[Extract similarity features]
-    D --> E[Score potential matches]
-    E --> F[Human review]
-    F --> G[Export reconciliation report]
-    F --> H[Collect reviewed labels for future training]
+- Reproducible synthetic datasets with hidden ground-truth IDs for evaluation.
+- CSV validation and normalization for hostnames, serial numbers, manufacturers, models, operating systems, and device types.
+- TF-IDF character n-gram cosine similarity and nearest-neighbor candidate retrieval, supplemented by exact-serial blocking.
+- Logistic regression pair scoring with hostname/model/vendor/OS/device-type features and explicit serial conflict evidence.
+- Identity-level train/test separation, precision, recall, F1, confusion matrix, candidate retrieval recall, false-positive counts, and an exact-serial baseline.
+- Streamlit dashboard with CSV uploads, side-by-side match review, local decision history, and CSV downloads.
+
+## Quick start
+
+Use Python 3.10 or later:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+streamlit run app.py
 ```
-1. Upload inventory exports from two or more sources.
-2. Validate fields and normalize asset identifiers and descriptions.
-3. Identify plausible candidate matches using identifiers and nearest-neighbor search.
-4. Calculate similarity features and estimate whether each pair represents the same asset.
-5. Present likely matches, uncertain cases and conflicting identifiers for review.
-6. Allow analysts to confirm or reject recommendations and export a reconciliation report.
-Illustrative example
-Field	Lansweeper record	CMDB record
-Hostname	DELL-LAT-5420-001	dell_lat5420_001
-Manufacturer	Dell Inc.	Dell
-Model	Latitude 5420	Dell Latitude 5420
-Serial number	DEMO123	DEMO123
-Operating system	Windows 11 Pro	Microsoft Windows 11 Pro
-These fictional records are plausible matches despite differences in naming. The proposed system would display the matching serial number and similar descriptions as evidence, rather than automatically merging the records.
 
-ITAM teams need accurate recommendations, CMDB owners need traceability, and security and privacy teams need controlled handling of inventory information. The initial solution will be read-only with respect to source systems. No asset will be automatically deleted or merged.
-Data sources and AI methods
-Data sources
-The initial prototype will use locally generated synthetic CSV datasets representing inventory exports. No confidential employer data or production credentials will be included in the public repository.
+Select **Synthetic demo** in the sidebar to explore the generated multi-source records. To use your own inventory, select **Upload CSV files** and provide at least two CSV files. Each file should contain one or more identity fields, such as `hostname`, `serial_number`, `manufacturer`, `model`, `operating_system`, and `device_type`. Source names are taken from the upload filenames. Common aliases such as `computer_name`, `serial`, and `vendor` are accepted.
 
-Planned fields include source record ID, hostname, serial number, manufacturer, model, operating system, device type and last discovery date. MAC addresses or other identifiers may be included only as synthetic values where useful.
+## Generate a synthetic CSV
 
-The dataset will contain known matching and non-matching records, including formatting differences, missing values, stale records, conflicting identifiers and similar devices that are actually distinct. A synthetic ground-truth asset ID will be used to generate evaluation labels, but will never be supplied to the model as an input feature.
-AI techniques
-Technique	Proposed application
-Bag of words	Represent textual asset descriptions as numerical features.
-TF-IDF	Give informative words and character sequences greater weight.
-Cosine similarity and vector distances	Compare normalized asset descriptions.
-Nearest neighbors	Retrieve plausible matching records without comparing every possible pair.
-Logistic regression	Estimate the probability that a candidate pair represents the same asset using labelled examples.
-Training and test data	Evaluate performance on unseen assets and reduce the risk of overfitting.
-Deterministic checks, such as exact serial-number matching and conflicting identifier detection, will complement the AI methods. Missing values will not be treated as evidence of a match. Conflicting reliable identifiers will be flagged for review.
-Model evaluation
-The planned evaluation will compare a simple exact-identifier baseline against the similarity-based and logistic regression approaches. Data will be split by underlying asset identity before generating training and test pairs, so records belonging to the same asset do not leak between sets. TF-IDF and model parameters will be fitted using training data only; decision thresholds will be selected on validation data.
+```powershell
+python -m assetmatch.synthetic --assets 60 --seed 17 --output data\synthetic_inventory.csv
+```
 
-Evaluation will include precision, recall, F1 score, a confusion matrix and candidate retrieval recall. False matches are particularly important because incorrectly combining two different assets can damage inventory integrity. No measured accuracy is available yet.
-Planned technology stack
-Component	Technology
-Programming	Python
-Data processing	pandas, NumPy
-Machine learning	scikit-learn
-User interface	Streamlit
-Input and output	CSV
-Testing	pytest
-Version control	Git and GitHub
-The prototype is designed to run locally on a CPU without paid AI APIs or a dedicated GPU.
-Challenges
-- Synthetic data cannot establish real-world accuracy or represent every enterprise inventory inconsistency.
-- Missing, reused or incorrectly recorded serial numbers can make reliable matching difficult.
-- Similar hostnames and hardware models do not necessarily identify the same device.
-- Virtual machines, cloned systems and hardware replacements may require different reconciliation rules.
-- Pairwise similarity is not necessarily transitive; grouping records into a single asset requires additional consistency checks.
-- Large inventories require efficient candidate retrieval and performance testing.
-- Model scores may not be well calibrated and must not be treated as guarantees of identity.
-- Inventory data may contain sensitive infrastructure or personal information. Production deployment requires appropriate access controls, data minimization and retention policies.
-AssetMatch AI will recommend potential matches, not establish software license compliance, determine contractual entitlements or replace an authoritative CMDB. Human review remains essential, particularly for uncertain or conflicting records.
-What next?
-The project will be developed in stages:
-- [ ] Define the common inventory schema and generate labelled synthetic datasets.
-- [ ] Implement CSV validation and data normalization.
-- [ ] Build the exact-match baseline and TF-IDF nearest-neighbor candidate retrieval.
-- [ ] Train and evaluate a logistic regression matching model.
-- [ ] Build a Streamlit interface for match review and evidence display.
-- [ ] Add CSV reconciliation exports, automated tests and reproducible evaluation documentation.
-- [ ] Publish demonstration screenshots and setup instructions.
-Future enhancements could include authorized integrations with enterprise inventory platforms, incremental reconciliation, analyst feedback, duplicate clustering, scalable indexing and audit history. Validation with appropriately authorized and anonymized real-world data would be necessary before enterprise deployment.
+The CSV includes `ground_truth_id` for offline evaluation. The application removes it before matching and never uses it as a model feature.
 
-Further development would benefit from collaboration with ITAM and CMDB specialists, machine learning engineers and security teams to validate matching rules, evaluation design and operational safeguards.
-Acknowledgments
-- Building AI — Elements of AI, created by the University of Helsinki and Reaktor, for the course concepts and final project README template.
-- Professional ITAM, SAM and CMDB reconciliation workflows for the project inspiration.
-- scikit-learn, BSD-3-Clause; pandas, BSD-3-Clause; NumPy, BSD-3-Clause; and Streamlit, Apache-2.0, are planned open-source dependencies. Their contributors are acknowledged; dependencies have not yet been integrated.
-AssetMatch AI is an independent educational project and is not affiliated with or endorsed by any of the enterprise software vendors mentioned above. No third-party datasets, code or images have been incorporated into the initial project design.
+## Evaluation and safeguards
+
+The model's 120 synthetic asset identities are split before pair generation: no identity appears in both training and test partitions. Candidate retrieval recall is reported separately from pair classification metrics. Results are illustrative, depend on the synthetic data design, and are not evidence of real-world accuracy. Similar descriptions do not prove identity; conflicting serial numbers are shown as a warning, and missing identifiers are not treated as matches.
+
+Analyst confirmations and rejections are stored locally in `~/.assetmatch-ai/review_history.sqlite3` (Windows: the current user's home directory). Set `ASSETMATCH_DB_PATH` to choose another local database file. Uploaded inventories are processed in the app session and are not sent to an external service. Treat inventory exports as sensitive; use only data you are authorized to process.
+
+## Tests
+
+```powershell
+python -m pytest
+```
+
+## Project layout
+
+```text
+app.py                    Streamlit dashboard
+assetmatch/normalization.py
+assetmatch/schema.py      Common inventory schema and validation
+assetmatch/synthetic.py   Synthetic data generator
+assetmatch/matching.py    Candidate retrieval, scoring, evaluation
+assetmatch/review_store.py
+tests/test_assetmatch.py
+```
+
+## Project status
+
+- [x] Synthetic multi-source inventory and known duplicate labels
+- [x] Data normalization and CSV validation
+- [x] TF-IDF candidate retrieval and logistic-regression scoring
+- [x] Held-out evaluation and exact-identifier baseline
+- [x] Streamlit review workflow and local decision history
+- [x] CSV exports and focused tests
+- [ ] Screenshots and hosted working demo
+- [ ] Publish implementation to GitHub
+
+AssetMatch AI is an independent educational project. It is not affiliated with or endorsed by Lansweeper, ServiceNow, Microsoft, Snow Software, Flexera, or the other vendors referenced in the demo.
