@@ -48,9 +48,9 @@ python -m pytest
 
 ## Online showcase and interactive demo
 
-The static GitHub Pages showcase is published at [jdxhenry.github.io/AssetMatch-AI](https://jdxhenry.github.io/AssetMatch-AI/). It includes application screenshots and a link to launch the interactive app on Streamlit Community Cloud. GitHub Pages serves static files only; it does not run the Python application.
+The static GitHub Pages showcase is published at [jdxhenry.github.io/AssetMatch-AI](https://jdxhenry.github.io/AssetMatch-AI/). The [interactive demo](https://assetmatch-ai-8munybuaeeaiqxrbzrwnuq.streamlit.app/) runs on Streamlit Community Cloud. GitHub Pages serves static files only; it does not run the Python application.
 
-To publish the interactive app, open [Deploy AssetMatch AI on Streamlit Community Cloud](https://share.streamlit.io/deploy?repo=jdxhenry/AssetMatch-AI&branch=main&mainModule=app.py), sign in with GitHub, choose `main` and `app.py`, and deploy. First-time deployment and account authorization must be completed by the repository owner. The public app warns users not to upload confidential, personal, or production inventory data; use synthetic or other non-sensitive CSVs only. Hosted decision history may be ephemeral.
+The public app warns users not to upload confidential, personal, or production inventory data; use synthetic or other non-sensitive CSVs only. Hosted decision history may be ephemeral. To redeploy or manage the app, use [Streamlit Community Cloud](https://share.streamlit.io/deploy?repo=jdxhenry/AssetMatch-AI&branch=main&mainModule=app.py).
 
 The Pages showcase is deployed from `site/` by `.github/workflows/pages.yml`. In repository settings, enable **Settings → Pages → Build and deployment → GitHub Actions** if Pages is not already enabled. After the workflow succeeds, the showcase URL above should become available.
 
@@ -78,6 +78,6 @@ tests/test_assetmatch.py
 - [x] CSV exports and focused tests
 - [x] Application screenshots and static GitHub Pages showcase
 - [x] Publish implementation to GitHub
-- [ ] Deploy and verify public Streamlit Community Cloud demo (owner authorization required)
+- [x] Deploy and verify public Streamlit Community Cloud demo
 
 AssetMatch AI is an independent educational project. It is not affiliated with or endorsed by Lansweeper, ServiceNow, Microsoft, Snow Software, Flexera, or the other vendors referenced in the demo.
