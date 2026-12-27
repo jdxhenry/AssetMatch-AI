@@ -12,6 +12,181 @@ from assetmatch.synthetic import generate_synthetic_inventory
 
 
 st.set_page_config(page_title="AssetMatch AI", page_icon="🔎", layout="wide")
+st.markdown(
+    """
+    <style>
+    :root {
+        --asset-ink: #17243b;
+        --asset-muted: #61728b;
+        --asset-blue: #2563eb;
+        --asset-border: #e2e8f0;
+        --asset-canvas: #f4f7fb;
+    }
+
+    .stApp {
+        background: var(--asset-canvas);
+        color: var(--asset-ink);
+    }
+
+    [data-testid="stHeader"] {
+        background: rgba(244, 247, 251, 0.88);
+    }
+
+    .block-container {
+        max-width: 1440px;
+        padding-top: 2.25rem;
+        padding-bottom: 3.5rem;
+    }
+
+    h1, h2, h3 {
+        color: var(--asset-ink);
+        letter-spacing: -0.025em;
+    }
+
+    h1 {
+        font-weight: 750;
+    }
+
+    [data-testid="stCaptionContainer"] {
+        color: var(--asset-muted);
+    }
+
+    .app-kicker {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        margin-bottom: 0.3rem;
+        color: #35527a;
+        font-size: 0.76rem;
+        font-weight: 750;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+    }
+
+    .app-kicker-dot {
+        width: 0.55rem;
+        height: 0.55rem;
+        border-radius: 50%;
+        background: #10b981;
+        box-shadow: 0 0 0 4px #d1fae5;
+    }
+
+    section[data-testid="stSidebar"] {
+        border-right: 1px solid #244362;
+        background: linear-gradient(165deg, #10243d 0%, #17395c 100%);
+    }
+
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3,
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+        color: #f1f5fb;
+    }
+
+    section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+        color: #bdcbe0;
+    }
+
+    section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+        color: #e6edf7;
+    }
+
+    section[data-testid="stSidebar"] [data-testid="stSlider"] {
+        padding-top: 0.35rem;
+        padding-bottom: 0.7rem;
+    }
+
+    div[data-testid="stMetric"] {
+        min-height: 7rem;
+        padding: 1.15rem 1.25rem;
+        border: 1px solid var(--asset-border);
+        border-radius: 14px;
+        background: #ffffff;
+        box-shadow: 0 4px 16px rgba(28, 48, 79, 0.045);
+    }
+
+    div[data-testid="stMetricLabel"] p {
+        color: var(--asset-muted);
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+
+    div[data-testid="stMetricValue"] {
+        color: #15345a;
+        font-weight: 750;
+    }
+
+    div[data-testid="stTabs"] button[role="tab"] {
+        padding: 0.7rem 1rem;
+        color: #52627a;
+        font-weight: 600;
+    }
+
+    div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+        color: var(--asset-blue);
+    }
+
+    div[data-testid="stAlert"] {
+        border-radius: 12px;
+        box-shadow: 0 3px 12px rgba(28, 48, 79, 0.035);
+    }
+
+    div[data-testid="stDataFrame"] {
+        overflow: hidden;
+        border: 1px solid var(--asset-border);
+        border-radius: 12px;
+        background: #ffffff;
+    }
+
+    div[data-testid="stDownloadButton"] button {
+        min-height: 2.65rem;
+        border: 1px solid #cbd8e8;
+        border-radius: 9px;
+        background: #ffffff;
+        color: #1d416e;
+        font-weight: 600;
+    }
+
+    div[data-testid="stButton"] button[kind="primary"] {
+        border: 1px solid #1d4ed8;
+        border-radius: 9px;
+        background: linear-gradient(115deg, #2563eb, #1749b5);
+        color: #ffffff;
+        font-weight: 650;
+    }
+
+    div[data-testid="stButton"] button:not([kind="primary"]) {
+        min-height: 2.7rem;
+        border-radius: 9px;
+        font-weight: 600;
+    }
+
+    div[data-testid="stFileUploader"] {
+        padding: 0.5rem;
+        border: 1px dashed #9eb4d0;
+        border-radius: 12px;
+        background: #ffffff;
+    }
+
+    @media (max-width: 760px) {
+        .block-container {
+            padding: 1.25rem 1rem 2rem;
+        }
+
+        div[data-testid="stMetric"] {
+            min-height: auto;
+            padding: 0.9rem;
+        }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+st.markdown(
+    '<div class="app-kicker"><span class="app-kicker-dot"></span> Asset intelligence workspace</div>',
+    unsafe_allow_html=True,
+)
 st.title("AssetMatch AI")
 st.caption("Explainable, human-reviewed inventory reconciliation. Source records are never merged or changed.")
 
@@ -84,8 +259,11 @@ with tab_overview:
         "High-confidence recommendations",
         int((matches["match_probability"] >= threshold).sum()) if not matches.empty else 0,
     )
-    st.subheader("Records by source")
-    st.bar_chart(records["source"].value_counts())
+    st.subheader("Inventory by source")
+    source_counts = (
+        records["source"].value_counts().rename_axis("Source").reset_index(name="Records")
+    )
+    st.bar_chart(source_counts, x="Source", y="Records", color="#2563eb")
     st.subheader("Candidate pair queue")
     if matches.empty:
         st.info("No cross-source candidate pairs were retrieved.")
